@@ -1,0 +1,32 @@
+# Documentation
+README.md
+DEPLOYMENT_VERCEL_GUIDE.md
+IMPLEMENTATION_SUMMARY.md
+
+# Tests
+tests/
+
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+.pytest_cache
+.venv
+venv/
+
+# Docker (not needed on Vercel)
+Dockerfile
+docker-compose.yml
+postgres_data/
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
